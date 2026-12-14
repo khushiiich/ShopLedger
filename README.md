@@ -2,6 +2,14 @@
 
 **Version:** 0.8.4
 
+## Live Demo
+
+**Try ShopLedger:** https://shopledger-yqko.onrender.com
+
+ShopLedger is deployed on Render. The live demo uses fictional sample products and customer accounts.
+
+**Note:** This demo uses temporary storage. Orders, stock changes and settlements may reset after a service restart or redeployment. Do not use it for real business transactions.
+
 ShopLedger is a retail and wholesale billing application with inventory management, GST calculations, customer credit tracking (Khata), order management, and settlement records.
 
 ## Features
