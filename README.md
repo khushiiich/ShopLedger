@@ -36,8 +36,8 @@ ShopLedger is a retail and wholesale billing application with inventory manageme
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd shopledger
+git clone https://github.com/khushiiich/ShopLedger.git
+cd ShopLedger
 ```
 
 Install dependencies:
