@@ -1,8 +1,93 @@
-﻿{
+﻿
+{
   "nextOrderId": 1001,
   "nextSettlementId": 501,
-  "products": [],
-  "customers": [],
+  "products": [
+    {
+      "id": 1,
+      "sku": "DEMO-001",
+      "name": "Demo Basmati Rice 5kg",
+      "category": "Staples & Grains",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 640,
+      "stock": 20,
+      "reserved": 2,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "sku": "DEMO-002",
+      "name": "Demo Sunflower Oil 1L",
+      "category": "Oils & Spices",
+      "unit": "bottle",
+      "hsn": "1512",
+      "price": 190,
+      "stock": 15,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 3,
+      "sku": "DEMO-003",
+      "name": "Demo Cow Ghee 500ml",
+      "category": "Dairy & Ghee",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 450,
+      "stock": 8,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 4,
+      "sku": "DEMO-004",
+      "name": "Demo Assam Tea 250g",
+      "category": "Beverages & Packaged",
+      "unit": "packet",
+      "hsn": "0902",
+      "price": 140,
+      "stock": 30,
+      "reserved": 0,
+      "reorderLevel": 10
+    },
+    {
+      "id": 5,
+      "sku": "DEMO-005",
+      "name": "Demo Chilli Powder 500g",
+      "category": "Oils & Spices",
+      "unit": "packet",
+      "hsn": "0904",
+      "price": 220,
+      "stock": 2,
+      "reserved": 0,
+      "reorderLevel": 5
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Retail Customer",
+      "phone": "0000000000",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0
+    },
+    {
+      "id": 2,
+      "name": "Demo Wholesale Account",
+      "phone": "0000000000",
+      "type": "Wholesale",
+      "gstin": "",
+      "creditLimit": 20000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0
+    }
+  ],
   "orders": [],
   "settlements": [],
   "auditLog": []
